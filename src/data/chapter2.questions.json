@@ -1,0 +1,213 @@
+[
+  {
+    "id": "Chatper2_Questionnaires:p1:q6",
+    "source": "Chatper2_Questionnaires.pdf",
+    "page": 1,
+    "stem": "All caused by which of the following? EX B, Efflux of Na* kK. Influx of K* dD,",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Influx of Nat A"
+      },
+      {
+        "id": "C",
+        "text": "Influx of Ga? B."
+      },
+      {
+        "id": "D",
+        "text": "Efflux of Ca?* 24"
+      }
+    ],
+    "answerId": null,
+    "difficulty": 1,
+    "tags": [
+      "chapter2"
+    ]
+  },
+  {
+    "id": "Chatper2_Questionnaires:p1:q7",
+    "source": "Chatper2_Questionnaires.pdf",
+    "page": 1,
+    "stem": "Wi ics states that the total energy of a closed sys- def tem is conserved, A statement is false. E. statement is true.",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Both statements are true. B."
+      },
+      {
+        "id": "B",
+        "text": "Both statements are false. je"
+      },
+      {
+        "id": "C",
+        "text": "The first statement is true; the second D."
+      },
+      {
+        "id": "D",
+        "text": "The first statement is false; the second"
+      }
+    ],
+    "answerId": null,
+    "difficulty": 1,
+    "tags": [
+      "chapter2"
+    ]
+  },
+  {
+    "id": "Chatper2_Questionnaires:p1:q3",
+    "source": "Chatper2_Questionnaires.pdf",
+    "page": 1,
+    "stem": "Which of the following is not a peptide A hormone? B fk. ADH 9, WI cal",
+    "choices": [
+      {
+        "id": "A",
+        "text": "PTH c"
+      },
+      {
+        "id": "B",
+        "text": "Insulin D."
+      },
+      {
+        "id": "C",
+        "text": "GH E."
+      },
+      {
+        "id": "D",
+        "text": "Aldosterone"
+      }
+    ],
+    "answerId": null,
+    "difficulty": 1,
+    "tags": [
+      "chapter2"
+    ]
+  },
+  {
+    "id": "Chatper2_Questionnaires:p1:q4",
+    "source": "Chatper2_Questionnaires.pdf",
+    "page": 1,
+    "stem": "Which of the following types of blood vessels A is responsible for the greatest proportion of B vascular resistance? Cc AL Arteries D, S. All of the following are trac: of carbonic: atihy- drase EXCEPT C B, inferconverts carbon dioxide and EK, bicarbonate, K, critical in osteoclastic activity WESTON is 6, All of the following are truc of cardiac muscle EXCEPT intrinsically, D, each cell has one centrally located nucleus, it E_ it is striated, s -",
+    "choices": [
+      {
+        "id": "A",
+        "text": "most isoforms contain a central zine atom. D, contractile activity is mediated"
+      },
+      {
+        "id": "B",
+        "text": "Arterioles E, it contains T tubules,"
+      },
+      {
+        "id": "C",
+        "text": "Capillaries significantly increases the reaction rate. it does not contain troponin."
+      },
+      {
+        "id": "D",
+        "text": "Venules 10, All highly active in platelets,"
+      },
+      {
+        "id": "E",
+        "text": "Veins syn"
+      }
+    ],
+    "answerId": null,
+    "difficulty": 1,
+    "tags": [
+      "chapter2"
+    ]
+  },
+  {
+    "id": "Chatper2_Questionnaires:p1:q7",
+    "source": "Chatper2_Questionnaires.pdf",
+    "page": 1,
+    "stem": "What autosomal recessive disease is caused by a ‘ deficiency of muscle glycogen phosphorylase?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Pompe disease"
+      },
+      {
+        "id": "B",
+        "text": "McArdle syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Hunter syndrome"
+      },
+      {
+        "id": "D",
+        "text": "Von Gierke disease"
+      },
+      {
+        "id": "E",
+        "text": "Hurler syndrome"
+      }
+    ],
+    "answerId": null,
+    "difficulty": 1,
+    "tags": [
+      "chapter2"
+    ]
+  },
+  {
+    "id": "Chatper2_Questionnaires:p1:q8",
+    "source": "Chatper2_Questionnaires.pdf",
+    "page": 1,
+    "stem": "Extracellular fluid comprises what amount of total body water?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "25%"
+      },
+      {
+        "id": "B",
+        "text": "33%"
+      },
+      {
+        "id": "C",
+        "text": "50%"
+      },
+      {
+        "id": "D",
+        "text": "66%"
+      },
+      {
+        "id": "E",
+        "text": "75%"
+      }
+    ],
+    "answerId": null,
+    "difficulty": 1,
+    "tags": [
+      "chapter2"
+    ]
+  },
+  {
+    "id": "Chatper2_Questionnaires:p1:q9",
+    "source": "Chatper2_Questionnaires.pdf",
+    "page": 1,
+    "stem": "Which of the following types of cartilage may calcify? D, Band C 10, All of the following are key enzymes in DNA synthesis EXCEPT if C, atninotransfersse, ; D, topoisomerase,",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Elastic polymerase."
+      },
+      {
+        "id": "B",
+        "text": "Hyaline exonuclease."
+      },
+      {
+        "id": "C",
+        "text": "Fibrocartilage"
+      },
+      {
+        "id": "E",
+        "text": "All of the above helicase,"
+      }
+    ],
+    "answerId": null,
+    "difficulty": 1,
+    "tags": [
+      "chapter2"
+    ]
+  }
+]
